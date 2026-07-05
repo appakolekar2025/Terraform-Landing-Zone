@@ -4,8 +4,11 @@
 *.tfstate.*
 crash.log
 
-# Lock file (optional)
+# Lock file
 .terraform.lock.hcl
 
-# Variable files (optional)
+# Variable files
 *.tfvars
+
+# Plan files
+*.tfplan
